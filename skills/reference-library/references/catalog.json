@@ -592,6 +592,38 @@
         "Bencho applies MIT to its free sounds and a separate licence to its Pro sounds. Check the selected sound and its attribution requirements before use.",
         "Bencho Pro permits sound use within finished products and restricts redistribution as standalone sounds or sound packs."
       ]
+    },
+    {
+      "id": "glisse",
+      "name": "Glisse",
+      "url": "https://glisse.kelvinzhang.ca",
+      "owner": "Kelvin Zhang",
+      "type": "react-component-library",
+      "license": "MIT",
+      "license_source": "https://github.com/0kzh/glisse/blob/main/LICENSE",
+      "reviewed_at": "2026-12-04",
+      "status": "reference-only",
+      "categories": [
+        "ui-ux"
+      ],
+      "summary": "React components that bring Liquid Glass-style surfaces and controls to the web.",
+      "tags": [
+        "react",
+        "components",
+        "liquid glass",
+        "glass effects",
+        "theming",
+        "ui"
+      ],
+      "use_when": "Exploring translucent controls and surfaces for a React interface or comparing Liquid Glass effects with the project's existing design system.",
+      "look_for": [
+        "Interactive component examples and code in the official documentation",
+        "Buttons, switches and guidance on theming and composing components",
+        "The upstream Agent Skill for component selection and integration guidance"
+      ],
+      "cautions": [
+        "Check contrast over moving backgrounds and test rendering performance in your target browsers before adopting the effect."
+      ]
     }
   ],
   "categories": [
