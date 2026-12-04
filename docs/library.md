@@ -31,13 +31,13 @@ The sections below contain the full saved notes. Nothing here installs itself.
 <!-- BEGIN GENERATED LIBRARY — edit catalog.json, not this section -->
 ## Browse by area
 
-[**UI / UX**](#ui--ux) · 10 references
+[**UI / UX**](#ui--ux) · 26 references
 [**Backend / API**](#backend--api) · 3 references
 [**Code Review**](#code-review) · 3 references
 [**Testing / QA**](#testing--qa) · 3 references
 [**Agent Workflows**](#agent-workflows) · 3 references
 
-> **17 unique sources** · 22 category placements. A project may appear in more than one section without being duplicated in the catalog. New unreviewed bookmarks are collected in the Inbox.
+> **33 unique sources** · 38 category placements. A project may appear in more than one section without being duplicated in the catalog. New unreviewed bookmarks are collected in the Inbox.
 
 ## Explore saved projects
 
@@ -57,6 +57,22 @@ Interfaces, visual systems, motion and meaningful first impressions.
 | **[Bencho Sounds](https://bencho.dev/sounds)** | A playable library of browser-synthesized interface sounds, including clicks, pops, drags and swells. | Comparing sound feedback for actions such as pressing a button, snapping a dragged item into place or completing a task. | [Per-item licenses; platform terms](https://bencho.dev/licence) |
 | **[Glisse](https://glisse.kelvinzhang.ca/)** | React components that bring Liquid Glass-style surfaces and controls to the web. | Exploring translucent controls and surfaces for a React interface or comparing Liquid Glass effects with the project's existing design system. | [MIT](https://github.com/0kzh/glisse/blob/main/LICENSE) |
 | **[Button Sounds](https://buttons.joshwcomeau.com/)** | Recorded clicks and toggles with several press and release samples per sound, available as audio files or an npm package. | Auditioning tactile feedback for buttons and switches or adding subtle variation to repeated UI actions. | [MIT](https://github.com/joshwcomeau/button-sounds/blob/main/LICENSE) |
+| **[Landdding](https://landdding.com/)** | Community-submitted website designs for landing-page inspiration. | Compare page structure, opening sections and calls to action across different products. | Unverified |
+| **[Modulify Templates](https://modulify.ai/templates)** | A catalog of website templates from Modulify. | Explore reusable page layouts and check the selected template’s requirements before adopting it. | Unverified |
+| **[Motionin](https://motionin.design/)** | A web design tool for experimenting with prompt-driven concepts. | Explore a site direction quickly and review the output before using it in a project. | Unverified |
+| **[Iconly](https://iconly.design/)** | A curated gallery of app, game and web app icons. | Compare app icon shapes, palettes and styles before designing an original icon. | Unverified |
+| **[Font In Logo](https://fontinlogo.com/)** | A reference that identifies typefaces associated with familiar brand logos. | Research typography choices for branding and verify the typeface licence separately. | Unverified |
+| **[On.design](https://on.design/)** | A design gallery ranked by its community. | Explore a broad set of visual directions early in a design project. | Unverified |
+| **[Recent](https://recent.design/)** | A curated gallery of design inspiration. | Compare typography, composition and visual direction for a new website. | Unverified |
+| **[60fps](https://60fps.design/)** | Recorded iOS interface interactions that can be inspected frame by frame. | Study the timing of transitions and gestures before designing an interaction. | Unverified |
+| **[Footer](https://footer.design/)** | A curated gallery of website footers with style and type filters. | Compare ways to organize site links, contact details and calls to action at the bottom of a page. | Unverified |
+| **[Backgrounds Supply](https://backgrounds.supply/)** | A collection of handcrafted and AI-generated backgrounds, wallpapers and gradients. | Explore background treatments for websites, presentations and visual assets. | Unverified |
+| **[Posts.design](https://posts.design/)** | A gallery of real brand posts, headers and social sharing images. | Collect references for launch graphics, announcements and link previews. | Unverified |
+| **[beUI](https://beui.dev/)** | Animated components and examples for React, Next.js and React Native. | Prototype an interaction and check dependencies and reduced-motion behavior before adopting a component. | Unverified |
+| **[Wonderlist](https://wonderlist.design/)** | Premium Figma website templates for categories including SaaS, agencies and portfolios. | Compare editable site layouts when exploring a starting point in Figma. | Unverified |
+| **[Mobbin](https://mobbin.com/)** | A searchable reference library of real mobile and web app screens. | Research how products present onboarding, data entry, settings and empty states. | Unverified |
+| **[Logo To Use](https://logotouse.com/)** | A premium gallery of Figma-editable logos for design projects and mockups. | Explore logo directions or select a placeholder after checking the terms for the intended use. | Unverified |
+| **[Paper Animation](https://paperanimation.ai/)** | A tool that turns selected objects in images into paper-style animations. | Create short clips for campaigns, social posts or visual experiments. | Unverified |
 
 ### Backend / API
 

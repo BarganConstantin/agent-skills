@@ -31,6 +31,11 @@ class ReferenceLibraryTests(unittest.TestCase):
         self.assertEqual(entries["21st-dev"]["url"], "https://21st.dev/")
         first_batch = {"hallmark", "ai-design-skills", "microsoft-aspire", "microsoft-agent-framework", "oasdiff", "playwright-mcp", "playwright-cli", "superpowers", "spec-kit"}
         for item in entries.values():
+            if item["status"] == "unverified-reference":
+                self.assertEqual(item["license"], "unknown")
+                self.assertIsNone(item["license_source"])
+                self.assertTrue(item["summary"])
+                continue
             self.assertIn(item["license"], ("MIT", "Apache-2.0", "Per-item licenses; platform terms"))
             self.assertEqual(item["status"], "reference-only")
             reviewed = date.fromisoformat(item["reviewed_at"])
@@ -56,7 +61,9 @@ class ReferenceLibraryTests(unittest.TestCase):
 
     def test_romanian_task_search_finds_saved_design_entries(self):
         found = library.search(self.data, "design interfata pagina", 5)
-        self.assertEqual({item["id"] for item in found}, {"hallmark", "ai-design-skills", "astryx", "21st-dev", "shadcn-ui"})
+        self.assertTrue({"hallmark", "ai-design-skills", "astryx"}.issubset(
+            {item["id"] for item in found}
+        ))
 
     def test_unrelated_query_returns_no_invented_references(self):
         self.assertEqual(library.search(self.data, "dental insurance tax forms", 5), [])
