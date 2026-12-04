@@ -680,6 +680,9 @@
       "use_when": "Compare page structure, opening sections and calls to action across different products.",
       "cautions": [
         "Verify the original terms and licence before reusing templates, assets or code."
+      ],
+      "look_for": [
+        "Newly submitted sites and community voting"
       ]
     },
     {
@@ -703,6 +706,9 @@
       "use_when": "Explore reusable page layouts and check the selected template’s requirements before adopting it.",
       "cautions": [
         "Verify the original terms and licence before reusing templates, assets or code."
+      ],
+      "look_for": [
+        "Template previews and details on how to use each layout"
       ]
     },
     {
@@ -726,6 +732,9 @@
       "use_when": "Explore a site direction quickly and review the output before using it in a project.",
       "cautions": [
         "Review the tool’s upload and output terms before using project assets."
+      ],
+      "look_for": [
+        "Examples of generated pages and controls for editing the result"
       ]
     },
     {
@@ -750,6 +759,9 @@
       "use_when": "Compare app icon shapes, palettes and styles before designing an original icon.",
       "cautions": [
         "Verify the original terms and licence before reusing templates, assets or code."
+      ],
+      "look_for": [
+        "Filters for category, color and style"
       ]
     },
     {
@@ -774,6 +786,9 @@
       "use_when": "Research typography choices for branding and verify the typeface licence separately.",
       "cautions": [
         "Verify the original terms and licence before reusing templates, assets or code."
+      ],
+      "look_for": [
+        "Brand-specific typeface identifications"
       ]
     },
     {
@@ -798,6 +813,9 @@
       "use_when": "Explore a broad set of visual directions early in a design project.",
       "cautions": [
         "Verify the original terms and licence before reusing templates, assets or code."
+      ],
+      "look_for": [
+        "Community rankings across a variety of visual work"
       ]
     },
     {
@@ -822,6 +840,9 @@
       "use_when": "Compare typography, composition and visual direction for a new website.",
       "cautions": [
         "Verify the original terms and licence before reusing templates, assets or code."
+      ],
+      "look_for": [
+        "Published examples to compare spacing, typography and art direction"
       ]
     },
     {
@@ -846,6 +867,9 @@
       "use_when": "Study the timing of transitions and gestures before designing an interaction.",
       "cautions": [
         "Verify the original terms and licence before reusing templates, assets or code."
+      ],
+      "look_for": [
+        "Frame-by-frame breakdowns of recorded iOS interactions"
       ]
     },
     {
@@ -870,6 +894,9 @@
       "use_when": "Compare ways to organize site links, contact details and calls to action at the bottom of a page.",
       "cautions": [
         "Verify the original terms and licence before reusing templates, assets or code."
+      ],
+      "look_for": [
+        "Filters by footer type and style"
       ]
     },
     {
@@ -894,6 +921,9 @@
       "use_when": "Explore background treatments for websites, presentations and visual assets.",
       "cautions": [
         "Verify the original terms and licence before reusing templates, assets or code."
+      ],
+      "look_for": [
+        "Handcrafted and AI-generated textures, wallpapers and gradients"
       ]
     },
     {
@@ -918,6 +948,9 @@
       "use_when": "Collect references for launch graphics, announcements and link previews.",
       "cautions": [
         "Verify the original terms and licence before reusing templates, assets or code."
+      ],
+      "look_for": [
+        "Launch announcements, social headers and link preview artwork"
       ]
     },
     {
@@ -943,6 +976,9 @@
       "use_when": "Prototype an interaction and check dependencies and reduced-motion behavior before adopting a component.",
       "cautions": [
         "Verify the original terms and licence before reusing templates, assets or code."
+      ],
+      "look_for": [
+        "Framework-specific demos and installation details"
       ]
     },
     {
@@ -968,6 +1004,9 @@
       "use_when": "Compare editable site layouts when exploring a starting point in Figma.",
       "cautions": [
         "Verify the original terms and licence before reusing templates, assets or code."
+      ],
+      "look_for": [
+        "Layouts for SaaS, portfolios, agencies and consulting"
       ]
     },
     {
@@ -992,6 +1031,9 @@
       "use_when": "Research how products present onboarding, data entry, settings and empty states.",
       "cautions": [
         "Verify the original terms and licence before reusing templates, assets or code."
+      ],
+      "look_for": [
+        "Search across screenshots from real mobile and web products"
       ]
     },
     {
@@ -1016,6 +1058,9 @@
       "use_when": "Explore logo directions or select a placeholder after checking the terms for the intended use.",
       "cautions": [
         "Verify the original terms and licence before reusing templates, assets or code."
+      ],
+      "look_for": [
+        "Editable examples with and without wordmarks"
       ]
     },
     {
@@ -1040,6 +1085,9 @@
       "use_when": "Create short clips for campaigns, social posts or visual experiments.",
       "cautions": [
         "Review the tool’s upload and output terms before using project assets."
+      ],
+      "look_for": [
+        "Examples that animate a selected part of an image"
       ]
     }
   ],
