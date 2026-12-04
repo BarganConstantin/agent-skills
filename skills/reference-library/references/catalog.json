@@ -624,6 +624,39 @@
       "cautions": [
         "Check contrast over moving backgrounds and test rendering performance in your target browsers before adopting the effect."
       ]
+    },
+    {
+      "id": "button-sounds",
+      "name": "Button Sounds",
+      "url": "https://buttons.joshwcomeau.com/",
+      "owner": "Josh Comeau",
+      "type": "ui-sound-effects-library",
+      "license": "MIT",
+      "license_source": "https://github.com/joshwcomeau/button-sounds/blob/main/LICENSE",
+      "reviewed_at": "2026-12-04",
+      "status": "reference-only",
+      "categories": [
+        "ui-ux"
+      ],
+      "summary": "Recorded clicks and toggles with several press and release samples per sound, available as audio files or an npm package.",
+      "tags": [
+        "audio",
+        "sound effects",
+        "buttons",
+        "microinteractions",
+        "react",
+        "sunete"
+      ],
+      "use_when": "Auditioning tactile feedback for buttons and switches or adding subtle variation to repeated UI actions.",
+      "look_for": [
+        "Interactive playground for previewing how the recordings sound across repeated clicks",
+        "Vanilla JavaScript and React APIs, plus downloadable WAV and MP3 files",
+        "Upstream instructions for self-hosting the audio"
+      ],
+      "cautions": [
+        "Raw audio files group multiple press and release samples together, so use the documented offsets when playing them directly.",
+        "Provide a mute control and keep essential interaction feedback available when audio is muted or blocked by the browser."
+      ]
     }
   ],
   "categories": [

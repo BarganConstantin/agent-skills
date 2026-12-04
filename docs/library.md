@@ -31,13 +31,13 @@ The sections below contain the full saved notes. Nothing here installs itself.
 <!-- BEGIN GENERATED LIBRARY — edit catalog.json, not this section -->
 ## Browse by area
 
-[**UI / UX**](#ui--ux) · 9 references
+[**UI / UX**](#ui--ux) · 10 references
 [**Backend / API**](#backend--api) · 3 references
 [**Code Review**](#code-review) · 3 references
 [**Testing / QA**](#testing--qa) · 3 references
 [**Agent Workflows**](#agent-workflows) · 3 references
 
-> **16 unique sources** · 21 category placements. A project may appear in more than one section without being duplicated in the catalog. New unreviewed bookmarks are collected in the Inbox.
+> **17 unique sources** · 22 category placements. A project may appear in more than one section without being duplicated in the catalog. New unreviewed bookmarks are collected in the Inbox.
 
 ## Explore saved projects
 
@@ -56,6 +56,7 @@ Interfaces, visual systems, motion and meaningful first impressions.
 | **[DesignBookmark Motion](https://designbookmark.com/motion)** | Live animated UI examples with code and coding-agent handoffs for exploring component interactions. | Choosing a concrete animation or interaction for a UI component and showing a coding agent the intended behavior before implementation. | [Per-item licenses; platform terms](https://designbookmark.com/terms) |
 | **[Bencho Sounds](https://bencho.dev/sounds)** | A playable library of browser-synthesized interface sounds, including clicks, pops, drags and swells. | Comparing sound feedback for actions such as pressing a button, snapping a dragged item into place or completing a task. | [Per-item licenses; platform terms](https://bencho.dev/licence) |
 | **[Glisse](https://glisse.kelvinzhang.ca/)** | React components that bring Liquid Glass-style surfaces and controls to the web. | Exploring translucent controls and surfaces for a React interface or comparing Liquid Glass effects with the project's existing design system. | [MIT](https://github.com/0kzh/glisse/blob/main/LICENSE) |
+| **[Button Sounds](https://buttons.joshwcomeau.com/)** | Recorded clicks and toggles with several press and release samples per sound, available as audio files or an npm package. | Auditioning tactile feedback for buttons and switches or adding subtle variation to repeated UI actions. | [MIT](https://github.com/joshwcomeau/button-sounds/blob/main/LICENSE) |
 
 ### Backend / API
 
