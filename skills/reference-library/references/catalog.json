@@ -657,6 +657,390 @@
         "Raw audio files group multiple press and release samples together, so use the documented offsets when playing them directly.",
         "Provide a mute control and keep essential interaction feedback available when audio is muted or blocked by the browser."
       ]
+    },
+    {
+      "id": "landdding",
+      "name": "Landdding",
+      "url": "https://landdding.com",
+      "owner": "Landdding",
+      "type": "landing-page-gallery",
+      "license": "unknown",
+      "license_source": null,
+      "reviewed_at": "2026-12-04",
+      "status": "unverified-reference",
+      "categories": [
+        "ui-ux"
+      ],
+      "summary": "Community-submitted website designs for landing-page inspiration.",
+      "tags": [
+        "landing pages",
+        "web design",
+        "hero sections"
+      ],
+      "use_when": "Compare page structure, opening sections and calls to action across different products.",
+      "cautions": [
+        "Verify the original terms and licence before reusing templates, assets or code."
+      ]
+    },
+    {
+      "id": "modulify-templates",
+      "name": "Modulify Templates",
+      "url": "https://modulify.ai/templates",
+      "owner": "Modulify Templates",
+      "type": "website-template-library",
+      "license": "unknown",
+      "license_source": null,
+      "reviewed_at": "2026-12-04",
+      "status": "unverified-reference",
+      "categories": [
+        "ui-ux"
+      ],
+      "summary": "A catalog of website templates from Modulify.",
+      "tags": [
+        "templates",
+        "website layouts"
+      ],
+      "use_when": "Explore reusable page layouts and check the selected template’s requirements before adopting it.",
+      "cautions": [
+        "Verify the original terms and licence before reusing templates, assets or code."
+      ]
+    },
+    {
+      "id": "motionin",
+      "name": "Motionin",
+      "url": "https://motionin.design",
+      "owner": "Motionin",
+      "type": "website-design-tool",
+      "license": "unknown",
+      "license_source": null,
+      "reviewed_at": "2026-12-04",
+      "status": "unverified-reference",
+      "categories": [
+        "ui-ux"
+      ],
+      "summary": "A web design tool for experimenting with prompt-driven concepts.",
+      "tags": [
+        "website prototypes",
+        "motion"
+      ],
+      "use_when": "Explore a site direction quickly and review the output before using it in a project.",
+      "cautions": [
+        "Review the tool’s upload and output terms before using project assets."
+      ]
+    },
+    {
+      "id": "iconly",
+      "name": "Iconly",
+      "url": "https://iconly.design",
+      "owner": "Iconly",
+      "type": "app-icon-gallery",
+      "license": "unknown",
+      "license_source": null,
+      "reviewed_at": "2026-12-04",
+      "status": "unverified-reference",
+      "categories": [
+        "ui-ux"
+      ],
+      "summary": "A curated gallery of app, game and web app icons.",
+      "tags": [
+        "app icons",
+        "branding",
+        "visual identity"
+      ],
+      "use_when": "Compare app icon shapes, palettes and styles before designing an original icon.",
+      "cautions": [
+        "Verify the original terms and licence before reusing templates, assets or code."
+      ]
+    },
+    {
+      "id": "font-in-logo",
+      "name": "Font In Logo",
+      "url": "https://fontinlogo.com",
+      "owner": "Font In Logo",
+      "type": "brand-typography-reference",
+      "license": "unknown",
+      "license_source": null,
+      "reviewed_at": "2026-12-04",
+      "status": "unverified-reference",
+      "categories": [
+        "ui-ux"
+      ],
+      "summary": "A reference that identifies typefaces associated with familiar brand logos.",
+      "tags": [
+        "typography",
+        "fonts",
+        "logos"
+      ],
+      "use_when": "Research typography choices for branding and verify the typeface licence separately.",
+      "cautions": [
+        "Verify the original terms and licence before reusing templates, assets or code."
+      ]
+    },
+    {
+      "id": "on-design",
+      "name": "On.design",
+      "url": "https://on.design",
+      "owner": "On.design",
+      "type": "design-gallery",
+      "license": "unknown",
+      "license_source": null,
+      "reviewed_at": "2026-12-04",
+      "status": "unverified-reference",
+      "categories": [
+        "ui-ux"
+      ],
+      "summary": "A design gallery ranked by its community.",
+      "tags": [
+        "visual design",
+        "art direction",
+        "community"
+      ],
+      "use_when": "Explore a broad set of visual directions early in a design project.",
+      "cautions": [
+        "Verify the original terms and licence before reusing templates, assets or code."
+      ]
+    },
+    {
+      "id": "recent-design",
+      "name": "Recent",
+      "url": "https://recent.design",
+      "owner": "Recent",
+      "type": "design-gallery",
+      "license": "unknown",
+      "license_source": null,
+      "reviewed_at": "2026-12-04",
+      "status": "unverified-reference",
+      "categories": [
+        "ui-ux"
+      ],
+      "summary": "A curated gallery of design inspiration.",
+      "tags": [
+        "art direction",
+        "typography",
+        "web design"
+      ],
+      "use_when": "Compare typography, composition and visual direction for a new website.",
+      "cautions": [
+        "Verify the original terms and licence before reusing templates, assets or code."
+      ]
+    },
+    {
+      "id": "60fps-design",
+      "name": "60fps",
+      "url": "https://60fps.design",
+      "owner": "60fps",
+      "type": "interface-motion-gallery",
+      "license": "unknown",
+      "license_source": null,
+      "reviewed_at": "2026-12-04",
+      "status": "unverified-reference",
+      "categories": [
+        "ui-ux"
+      ],
+      "summary": "Recorded iOS interface interactions that can be inspected frame by frame.",
+      "tags": [
+        "animation",
+        "interaction design",
+        "iOS"
+      ],
+      "use_when": "Study the timing of transitions and gestures before designing an interaction.",
+      "cautions": [
+        "Verify the original terms and licence before reusing templates, assets or code."
+      ]
+    },
+    {
+      "id": "footer-design",
+      "name": "Footer",
+      "url": "https://footer.design",
+      "owner": "Footer",
+      "type": "website-footer-gallery",
+      "license": "unknown",
+      "license_source": null,
+      "reviewed_at": "2026-12-04",
+      "status": "unverified-reference",
+      "categories": [
+        "ui-ux"
+      ],
+      "summary": "A curated gallery of website footers with style and type filters.",
+      "tags": [
+        "footers",
+        "navigation",
+        "web design"
+      ],
+      "use_when": "Compare ways to organize site links, contact details and calls to action at the bottom of a page.",
+      "cautions": [
+        "Verify the original terms and licence before reusing templates, assets or code."
+      ]
+    },
+    {
+      "id": "backgrounds-supply",
+      "name": "Backgrounds Supply",
+      "url": "https://backgrounds.supply",
+      "owner": "Backgrounds Supply",
+      "type": "background-asset-library",
+      "license": "unknown",
+      "license_source": null,
+      "reviewed_at": "2026-12-04",
+      "status": "unverified-reference",
+      "categories": [
+        "ui-ux"
+      ],
+      "summary": "A collection of handcrafted and AI-generated backgrounds, wallpapers and gradients.",
+      "tags": [
+        "backgrounds",
+        "gradients",
+        "wallpapers"
+      ],
+      "use_when": "Explore background treatments for websites, presentations and visual assets.",
+      "cautions": [
+        "Verify the original terms and licence before reusing templates, assets or code."
+      ]
+    },
+    {
+      "id": "posts-design",
+      "name": "Posts.design",
+      "url": "https://posts.design",
+      "owner": "Posts.design",
+      "type": "social-design-gallery",
+      "license": "unknown",
+      "license_source": null,
+      "reviewed_at": "2026-12-04",
+      "status": "unverified-reference",
+      "categories": [
+        "ui-ux"
+      ],
+      "summary": "A gallery of real brand posts, headers and social sharing images.",
+      "tags": [
+        "social media",
+        "launches",
+        "open graph"
+      ],
+      "use_when": "Collect references for launch graphics, announcements and link previews.",
+      "cautions": [
+        "Verify the original terms and licence before reusing templates, assets or code."
+      ]
+    },
+    {
+      "id": "beui",
+      "name": "beUI",
+      "url": "https://beui.dev",
+      "owner": "beUI",
+      "type": "animated-component-library",
+      "license": "unknown",
+      "license_source": null,
+      "reviewed_at": "2026-12-04",
+      "status": "unverified-reference",
+      "categories": [
+        "ui-ux"
+      ],
+      "summary": "Animated components and examples for React, Next.js and React Native.",
+      "tags": [
+        "react",
+        "next.js",
+        "react native",
+        "animation"
+      ],
+      "use_when": "Prototype an interaction and check dependencies and reduced-motion behavior before adopting a component.",
+      "cautions": [
+        "Verify the original terms and licence before reusing templates, assets or code."
+      ]
+    },
+    {
+      "id": "wonderlist",
+      "name": "Wonderlist",
+      "url": "https://wonderlist.design",
+      "owner": "Wonderlist",
+      "type": "figma-template-library",
+      "license": "unknown",
+      "license_source": null,
+      "reviewed_at": "2026-12-04",
+      "status": "unverified-reference",
+      "categories": [
+        "ui-ux"
+      ],
+      "summary": "Premium Figma website templates for categories including SaaS, agencies and portfolios.",
+      "tags": [
+        "figma",
+        "website templates",
+        "saas",
+        "portfolios"
+      ],
+      "use_when": "Compare editable site layouts when exploring a starting point in Figma.",
+      "cautions": [
+        "Verify the original terms and licence before reusing templates, assets or code."
+      ]
+    },
+    {
+      "id": "mobbin",
+      "name": "Mobbin",
+      "url": "https://mobbin.com",
+      "owner": "Mobbin",
+      "type": "product-design-reference",
+      "license": "unknown",
+      "license_source": null,
+      "reviewed_at": "2026-12-04",
+      "status": "unverified-reference",
+      "categories": [
+        "ui-ux"
+      ],
+      "summary": "A searchable reference library of real mobile and web app screens.",
+      "tags": [
+        "product design",
+        "app screens",
+        "user flows"
+      ],
+      "use_when": "Research how products present onboarding, data entry, settings and empty states.",
+      "cautions": [
+        "Verify the original terms and licence before reusing templates, assets or code."
+      ]
+    },
+    {
+      "id": "logo-to-use",
+      "name": "Logo To Use",
+      "url": "https://logotouse.com",
+      "owner": "Logo To Use",
+      "type": "logo-asset-library",
+      "license": "unknown",
+      "license_source": null,
+      "reviewed_at": "2026-12-04",
+      "status": "unverified-reference",
+      "categories": [
+        "ui-ux"
+      ],
+      "summary": "A premium gallery of Figma-editable logos for design projects and mockups.",
+      "tags": [
+        "logos",
+        "branding",
+        "figma"
+      ],
+      "use_when": "Explore logo directions or select a placeholder after checking the terms for the intended use.",
+      "cautions": [
+        "Verify the original terms and licence before reusing templates, assets or code."
+      ]
+    },
+    {
+      "id": "paper-animation",
+      "name": "Paper Animation",
+      "url": "https://paperanimation.ai",
+      "owner": "Paper Animation",
+      "type": "creative-animation-tool",
+      "license": "unknown",
+      "license_source": null,
+      "reviewed_at": "2026-12-04",
+      "status": "unverified-reference",
+      "categories": [
+        "ui-ux"
+      ],
+      "summary": "A tool that turns selected objects in images into paper-style animations.",
+      "tags": [
+        "animation",
+        "paper graphics",
+        "social video"
+      ],
+      "use_when": "Create short clips for campaigns, social posts or visual experiments.",
+      "cautions": [
+        "Review the tool’s upload and output terms before using project assets."
+      ]
     }
   ],
   "categories": [
