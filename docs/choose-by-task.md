@@ -16,6 +16,7 @@ Tools such as browsers and Figma must be connected separately where required.
 | Resume work and understand the current state | [compass](../skills/compass/SKILL.md) | “Use compass: where did we stop and what is next?” |
 | Check whether a new user can reach a useful result | [first-user-audit](../skills/first-user-audit/SKILL.md) | “Use first-user-audit on this isolated local preview.” |
 | Identify tests that can safely be removed | [prune-tests](../skills/prune-tests/SKILL.md) | “Use prune-tests on this branch’s new tests. Show evidence before deleting anything.” |
+| Check that pages look right on phones, tablets and monitors | [every-screen](../skills/every-screen/SKILL.md) | “Use every-screen on my local site. Fix what breaks and show me the sheets.” |
 | Design the UI in Figma before implementation | [figma-design-system](../skills/figma-design-system/SKILL.md) | “Use figma-design-system for this product’s components, states and themes.” |
 | Learn a topic through questions and practice | [socratic-tutor](../skills/socratic-tutor/SKILL.md) | “Use socratic-tutor to teach me SQL joins.” |
 | Stop correcting the same design mistakes in every session | [learn-taste](../skills/learn-taste/SKILL.md) | “/learn-taste Also read my last three sessions. I keep correcting the same mistakes.” |

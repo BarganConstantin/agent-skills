@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Self test</title>
+<style>
+  body { margin: 0; font: 16px/1.4 system-ui; }
+  section { padding: 12px 16px; }
+  .btn { display: inline-block; padding: 10px 20px; background: #246; color: #fff; }
+  .bar { display: flex; justify-content: space-between; }
+  .bar b { flex: none; }
+</style>
+<section style="overflow: hidden; width: 200px"><div style="white-space: nowrap; font-size: 40px">Cut heading here</div></section>
+<section><div style="white-space: nowrap; width: 100px">This line leaves the narrow phone screen on the right side for sure</div></section>
+<section><a class="btn" style="width: 90px">Two line button</a></section>
+<section><input id="cut-field" style="width: 60px" value="490154203237518"></section>
+<section><input id="small-field" style="font-size: 13px" value="a"></section>
+<section class="bar"><b style="width: 200px">Logo touches</b><b style="width: 155px">menu</b></section>
+<section><button style="width: 18px; height: 18px; padding: 0; font-size: 9px">x</button></section>
+<section style="position: relative; height: 60px"><p style="margin: 0">Paragraph under the price box</p><div style="position: absolute; left: 120px; top: 14px; padding: 6px; background: #fff; border: 1px solid">Price $15</div></section>
+<section><p>Fine paragraph that wraps on two lines because it is a normal long sentence.</p><a class="btn">Fine button</a></section>
+<section style="overflow-x: auto; white-space: nowrap">Fine scroller with a very long line that the visitor can swipe sideways to read</section>
+<section style="overflow: hidden; text-overflow: ellipsis; white-space: nowrap; width: 150px">Fine ellipsis text that is shortened on purpose</section>
+<section class="bar"><b>Fine left</b><b>Fine right</b></section>
+<script type="application/json" id="expected">
+{ "find": ["page scrolls sideways", "text is cut: \"Cut heading", "text leaves the screen: \"This line", "button text takes 2 lines: \"Two line", "field value is cut: \"490154", "under 16px: \"a\"", "too close, 3px apart: \"Logo touches\"", "small touch target 18x18", "\"Price $15\" may cover \"Paragraph"] }
+</script>
+</html>
