@@ -626,6 +626,37 @@
       ]
     },
     {
+      "id": "liquid-glass-ui",
+      "name": "Liquid Glass UI",
+      "url": "https://liquidglass.onemorethink.dev/docs",
+      "owner": "bilalgursen",
+      "type": "react-component-library",
+      "license": "MIT",
+      "license_source": "https://github.com/bilalgursen/liquid-glass/blob/main/LICENSE",
+      "reviewed_at": "2026-12-21",
+      "status": "reference-only",
+      "categories": [
+        "ui-ux"
+      ],
+      "summary": "Copy-in React controls with WebGL2 refraction and spring-based motion.",
+      "tags": [
+        "react",
+        "components",
+        "liquid glass",
+        "webgl2",
+        "refraction",
+        "motion"
+      ],
+      "use_when": "Prototyping refractive buttons, tabs, sliders or other interactive controls for a React interface.",
+      "look_for": [
+        "Interactive demos that show refraction over live backgrounds and spring motion during input.",
+        "A shared WebGL2 renderer, CSS fallback and reduced-motion behavior."
+      ],
+      "cautions": [
+        "The visual effect requires WebGL2. Review the React and Tailwind prerequisites and test the fallback before adopting the components."
+      ]
+    },
+    {
       "id": "button-sounds",
       "name": "Button Sounds",
       "url": "https://buttons.joshwcomeau.com/",
