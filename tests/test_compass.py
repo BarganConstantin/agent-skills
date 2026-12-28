@@ -2,12 +2,14 @@
 import importlib.util
 import os
 import pathlib
+import re
 import subprocess
 import tempfile
 import unittest
 from unittest import mock
 
-SCRIPT = pathlib.Path(__file__).resolve().parents[1] / "skills" / "compass" / "scripts" / "state.py"
+SKILL_DIR = pathlib.Path(__file__).resolve().parents[1] / "skills" / "compass"
+SCRIPT = SKILL_DIR / "scripts" / "state.py"
 spec = importlib.util.spec_from_file_location("compass_state", SCRIPT)
 state = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(state)
@@ -113,6 +115,62 @@ class GitStateTests(unittest.TestCase):
             lines = state.describe(work)
 
         self.assertIn("WARNING: the upstream is the target branch; a bare push would land there", lines)
+
+
+def skill_section(heading):
+    text = (SKILL_DIR / "SKILL.md").read_text(encoding="utf-8")
+    start = text.index(heading)
+    end = text.find("\n## ", start + len(heading))
+    return text[start:] if end == -1 else text[start:end]
+
+
+def quoted_table_rows(section):
+    rows = []
+    for line in section.splitlines():
+        body = line.lstrip("> ").strip()
+        if body.startswith("|") and not re.fullmatch(r"\|[-| ]+\|", body):
+            rows.append([cell.strip() for cell in body.strip("|").split("|")])
+    return rows
+
+
+class OutputShapeTests(unittest.TestCase):
+    STATE_MARKERS = ("\u2705", "\u23f3", "\U0001f553")
+
+    def test_output_asks_for_a_status_table_and_a_next_steps_table(self):
+        output = skill_section("## 2. Output")
+        for words in ("Where we are", "What", "Ticket", "State", "What I propose next", "Step",
+                      "Unde suntem", "Ce", "Tichet", "Ce propun mai departe", "Pas"):
+            with self.subTest(words=words):
+                self.assertIn(words, output)
+        for marker in self.STATE_MARKERS:
+            with self.subTest(marker=marker):
+                self.assertIn(marker, output)
+        self.assertIn("one-row table", output)
+        self.assertNotIn("bullets", output)
+
+    def test_reference_example_answers_with_both_tables(self):
+        rows = quoted_table_rows(skill_section("## 4. Reference"))
+        self.assertIn(["What", "Ticket", "State"], rows)
+        self.assertIn(["Step", "What"], rows)
+
+    def test_reference_states_start_with_a_marker_done_then_in_progress_then_waiting(self):
+        rows = quoted_table_rows(skill_section("## 4. Reference"))
+        states = [row[2] for row in rows if len(row) == 3 and row != ["What", "Ticket", "State"]]
+        ranks = [next(i for i, marker in enumerate(self.STATE_MARKERS) if state.startswith(marker)) for state in states]
+        self.assertEqual(sorted(ranks), ranks)
+        self.assertEqual({0, 1, 2}, set(ranks))
+
+    def test_reference_example_keeps_the_cell_budget(self):
+        rows = quoted_table_rows(skill_section("## 4. Reference"))
+        cells = [cell for row in rows for cell in row]
+        self.assertLessEqual(sum(len(cell.split()) for cell in cells), 150)
+        self.assertTrue(all(len(cell.split()) <= 20 for cell in cells))
+
+    def test_description_names_the_table_shape(self):
+        description = re.search(r"^description: (.*)$", (SKILL_DIR / "SKILL.md").read_text(encoding="utf-8"), re.M)[1]
+        self.assertIn("table", description)
+        self.assertNotIn("What we have /", description)
+        self.assertLessEqual(len(description), 1024)
 
 
 if __name__ == "__main__":
