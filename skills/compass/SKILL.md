@@ -1,6 +1,6 @@
 ---
 name: compass
-description: Short orientation at the start or in the middle of a coding session. It says where we are, what we have and what comes next, and the user does not have to explain anything. It reads the conversation first, then live read-only state - the git branch and its commits against the target, the open merge or pull request with its checks and unresolved threads, the Jira ticket with its subtasks, and any background job that still runs. It answers in about 150 words in a fixed shape - a Where we are table with one row per work item and its state (done, in progress or waiting), a What I propose next table of one to three steps, and one question that starts the next step. It writes in the user's language, with Simplified Technical English rules. Strictly read-only. Use when the user says "/compass", "where are we", "status", "recap", "what's next", "where did we stop", "in short words", "unde suntem", "ce avem", "ce urmează", "unde am rămas", or opens a session and asks for orientation.
+description: Short orientation at the start or in the middle of a coding session. It says where we are, what we have and what comes next, and the user does not have to explain anything. It reads the conversation first, then live read-only state - the git branch and its commits, the open merge or pull request with its checks and unresolved threads, the Jira ticket with its subtasks, and any background job that still runs. It answers in about 150 words in a fixed shape - a Where we are table with one row per work item and its state (done, in progress or waiting), a What I propose next table of one to three steps, and one question that starts the next step. On a repeat call, only what changed. It writes in the user's language, with Simplified Technical English rules. Strictly read-only. Use when the user says "/compass", "where are we", "status", "recap", "what's next", "where did we stop", "in short words", "unde suntem", "ce avem", "ce urmează", "unde am rămas", or opens a session and asks for orientation.
 ---
 
 # compass: where we are, what we have, what comes next
@@ -88,6 +88,24 @@ Use exactly this shape:
 
 Budget: the text in the table cells stays at about 150 words in total. Each cell is one short sentence.
 
+### A repeat call
+
+When the conversation already holds an earlier compass answer, that answer is the baseline. The
+first call of a conversation has no baseline and covers the whole work of the session.
+
+On a repeat call, show only what changed since the baseline, plus what is still open:
+
+- Rows that became ✅ since the baseline.
+- Every ⏳ and 🕓 row, with its current state.
+- New work items that started after the baseline.
+
+A row that was already ✅ in the baseline does not appear again. In its place, add one short line
+under the table: "Done earlier and already shown: N items." In Romanian: "Gata mai devreme,
+deja arătate: N." Here N counts the rows left out.
+
+When nothing changed since the baseline, say so in one line, then show the open rows. "What I
+propose next" is computed fresh, as on the first call.
+
 ## 3. Style
 
 Apply the ASD-STE100 (Simplified Technical English) rules, in any language:
@@ -124,6 +142,10 @@ Copy the tone and the density of this answer, not its content.
 > | 3 | After the live check, I adjust the email texts if they read badly. |
 >
 > Shall I open the merge request?
+
+A repeat call for the same session, after SHOP-424 became ✅, shows only the SHOP-420 row, the
+SHOP-424 row and the new row for work that started later. Under the table it adds the line "Done
+earlier and already shown: 4 items." The four ✅ rows of the first answer do not appear again.
 
 What makes it work: each What cell says what the product now does, and nothing names a class. Each
 State cell starts with its mark, so the eye finds the open rows at once. Each step is one action the
