@@ -172,6 +172,25 @@ class OutputShapeTests(unittest.TestCase):
         self.assertNotIn("What we have /", description)
         self.assertLessEqual(len(description), 1024)
 
+    def test_repeat_call_shows_only_what_changed_since_the_baseline(self):
+        output = skill_section("## 2. Output")
+        self.assertIn("A repeat call", output)
+        self.assertIn("baseline", output)
+        self.assertIn("does not appear again", output)
+        self.assertIn("Done earlier and already shown: N items.", output)
+        self.assertIn("Gata mai devreme, deja arătate: N.", output.replace("\n", " "))
+        self.assertIn("the first call of a conversation has no baseline", output.replace("\n", " ").lower())
+
+    def test_reference_shows_the_repeat_answer_for_the_same_example(self):
+        reference = skill_section("## 4. Reference").replace("\n", " ")
+        self.assertIn("A repeat call", reference)
+        self.assertIn("Done earlier and already shown: 4 items.", reference)
+
+    def test_description_mentions_the_repeat_call(self):
+        description = re.search(r"^description: (.*)$", (SKILL_DIR / "SKILL.md").read_text(encoding="utf-8"), re.M)[1]
+        self.assertIn("on a repeat call, only what changed", description.lower())
+        self.assertLessEqual(len(description), 1024)
+
 
 if __name__ == "__main__":
     unittest.main()
