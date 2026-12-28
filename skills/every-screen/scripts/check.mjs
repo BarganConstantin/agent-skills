@@ -24,6 +24,8 @@ const flag = name => args.includes(`--${name}`);
 const option = name => { const at = args.indexOf(`--${name}`); return at < 0 ? undefined : args[at + 1]; };
 const list = name => option(name)?.split(',').filter(Boolean);
 const target = args[0]?.startsWith('--') ? undefined : args[0];
+/** The media a tab emulates: reduced motion unless asked otherwise, and the colour scheme of --scheme light|dark. */
+const media = motion => ({ features: [{ name: 'prefers-reduced-motion', value: motion }, ...(option('scheme') ? [{ name: 'prefers-color-scheme', value: option('scheme') }] : [])] });
 
 const DEFAULTS = {
   ready: () => document.readyState === 'complete',
@@ -37,7 +39,7 @@ const DEFAULTS = {
 
 async function profile() {
   if (flag('selftest')) return { ...DEFAULTS, url: pathToFileURL(path.join(HERE, 'selftest.html')).href, settle: 100 };
-  if (!target) throw new Error('Usage: check.mjs <profile name | profile.mjs | url> [--pages a,b] [--devices phone,tablet,desktop,390] [--lang es] [--loader] [--film /path] [--fps] [--motion] [--out DIR] [--selftest]');
+  if (!target) throw new Error('Usage: check.mjs <profile name | profile.mjs | url> [--pages a,b] [--devices phone,tablet,desktop,390] [--sizes 360x657,915x356] [--lang es] [--loader] [--film /path] [--fps] [--motion] [--scheme light|dark] [--out DIR] [--selftest]');
   if (/^(https?|file):/.test(target)) return { ...DEFAULTS, url: target, pages: (list('pages') ?? ['']).map(p => ({ path: p })) };
   const file = target.endsWith('.mjs') ? path.resolve(target) : path.join(PROFILES, `${target}.mjs`);
   if (!fs.existsSync(file)) {
@@ -103,7 +105,7 @@ async function open(browser, site, device, { block = [], prepare } = {}) {
     if (method === 'Log.entryAdded' && params.entry.level === 'error' && !block.length) problems.push(`browser error: ${params.entry.text.slice(0, 110)} ${params.entry.url?.split('?')[0].slice(-60) ?? ''}`);
   });
   await emulate(tab, device);
-  if (!flag('motion')) await tab.call('Emulation.setEmulatedMedia', { features: [{ name: 'prefers-reduced-motion', value: 'reduce' }] });
+  await tab.call('Emulation.setEmulatedMedia', media(flag('motion') ? 'no-preference' : 'reduce'));
   if (block.length) await tab.call('Network.setBlockedURLs', { urls: block });
   const storage = Object.entries(site.storage);
   if (storage.length) await tab.call('Page.addScriptToEvaluateOnNewDocument', { source: storage.map(([key, value]) => `try{localStorage.setItem(${JSON.stringify(key)},${JSON.stringify(value)})}catch{}`).join(';') });
@@ -134,7 +136,7 @@ async function loader(browser, site, devices, out) {
 
 async function film(browser, site, devices, out) {
   const device = devices.find(d => d.width === 1366) ?? devices[0];
-  const { tab } = await open(browser, site, device, { prepare: t => t.call('Emulation.setEmulatedMedia', { features: [{ name: 'prefers-reduced-motion', value: 'no-preference' }] }) });
+  const { tab } = await open(browser, site, device, { prepare: t => t.call('Emulation.setEmulatedMedia', media('no-preference')) });
   await until(tab, site.ready, site.wait);
   await sleep(2500);
   const frames = [];
@@ -161,7 +163,7 @@ async function film(browser, site, devices, out) {
 
 async function smooth(browser, site, devices) {
   const device = devices.find(d => d.width === 390) ?? devices[0];
-  const { tab } = await open(browser, site, device, { prepare: async t => { await t.call('Emulation.setCPUThrottlingRate', { rate: 4 }); await t.call('Emulation.setEmulatedMedia', { features: [{ name: 'prefers-reduced-motion', value: 'no-preference' }] }); } });
+  const { tab } = await open(browser, site, device, { prepare: async t => { await t.call('Emulation.setCPUThrottlingRate', { rate: 4 }); await t.call('Emulation.setEmulatedMedia', media('no-preference')); } });
   await until(tab, site.ready, site.wait);
   await sleep(3000);
   const pass = () => tab.run(async () => {
@@ -255,7 +257,9 @@ function selftest(rows) {
 const started = Date.now();
 const site = await profile();
 const wanted = flag('selftest') ? ['390'] : list('devices');
-const devices = wanted ? DEVICES.filter(d => wanted.includes(d.kind) || wanted.includes(String(d.width))) : DEVICES;
+/** --sizes 360x657,915x356: exact visible areas, such as a phone with its browser bar shown and hidden. */
+const sizes = list('sizes')?.map(size => { const [width, height] = size.split('x').map(Number); return { kind: 'custom', name: size, width, height, scale: Math.min(width, height) < 600 ? 3 : 1, touch: true }; });
+const devices = sizes ?? (wanted ? DEVICES.filter(d => wanted.includes(d.kind) || wanted.includes(String(d.width))) : DEVICES);
 if (!devices.length) throw new Error(`No device matches ${wanted}. Known: ${DEVICES.map(d => d.width).join(' ')}`);
 const out = path.resolve(option('out') ?? fs.mkdtempSync(path.join(os.tmpdir(), 'every-screen-sheets-')));
 fs.mkdirSync(out, { recursive: true });
