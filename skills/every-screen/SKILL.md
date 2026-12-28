@@ -27,11 +27,13 @@ The tool measures. You look at the sheets, fix the causes, and keep what was lea
 | Any address | `node $S/check.mjs https://host/page --out <dir>` |
 | Every page of a saved profile | `node $S/check.mjs <profile> --out <dir>` |
 | Only some pages or screens | `… --pages /,/checkout --devices phone,1024` |
+| Exact visible areas, such as a phone with its browser bars shown and hidden | `… --sizes 360x657,360x763,740x304` |
 | Another language | `… --lang es` |
 | The loading screen, held still | `… --loader` |
 | How a page opens, as a storyboard | `… --film /sign-in` |
 | Scroll smoothness on a slow phone | `… --fps` |
 | With animations on | `… --motion` |
+| Dark or light colour scheme | `… --scheme dark` |
 | Real Safari, macOS only | `node $S/safari.mjs "<url>,<url>" --device "iPhone 17" --cert <dev-cert.pem> --out <dir>` |
 | The tool itself | `node $S/check.mjs --selftest` |
 
