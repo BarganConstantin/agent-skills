@@ -18,6 +18,7 @@ Skills are installable instructions. Library entries are bookmarks, not installe
 | [reference-library](skills/reference-library/SKILL.md) | Offline catalog of saved projects and references. [Browse](docs/library.md). | Python 3.10+ |
 | [prune-tests](skills/prune-tests/SKILL.md) | Finds redundant tests and removes only the ones you approve. .NET first. | Python 3.10+, .NET SDK |
 | [compass](skills/compass/SKILL.md) | Resume a session: a status table and a next-steps table. Read-only. | Python 3.10+, git |
+| [hattrick](skills/hattrick/SKILL.md) | Tests several finished branches of one repository in a single run, and names the branch at fault. | Git 2.38+ |
 | [every-screen](skills/every-screen/SKILL.md) | Checks pages on 10 screens at once, phone to ultrawide: finds what breaks and makes one picture sheet per page. | Node.js 22+, Chrome |
 | [figma-design-system](skills/figma-design-system/SKILL.md) | Design tokens, components and states in Figma before code. | Figma MCP |
 | [socratic-tutor](skills/socratic-tutor/SKILL.md) | Learn through questions, practice and progress checks. [MIT and source](skills/socratic-tutor/UPSTREAM.md). | No extra tools |
@@ -32,6 +33,7 @@ npx skills add BarganConstantin/agent-skills --skill first-user-audit
 npx skills add BarganConstantin/agent-skills --skill reference-library
 npx skills add BarganConstantin/agent-skills --skill prune-tests
 npx skills add BarganConstantin/agent-skills --skill compass
+npx skills add BarganConstantin/agent-skills --skill hattrick
 npx skills add BarganConstantin/agent-skills --skill every-screen
 npx skills add BarganConstantin/agent-skills --skill figma-design-system
 npx skills add BarganConstantin/agent-skills --skill socratic-tutor
