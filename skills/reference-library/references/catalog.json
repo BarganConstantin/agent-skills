@@ -1089,6 +1089,233 @@
       "look_for": [
         "Examples that animate a selected part of an image"
       ]
+    },
+    {
+      "id": "impeccable",
+      "name": "Impeccable",
+      "url": "https://github.com/pbakaus/impeccable",
+      "owner": "pbakaus",
+      "type": "design-agent-skill",
+      "license": "Apache-2.0",
+      "license_source": "https://github.com/pbakaus/impeccable/blob/main/LICENSE",
+      "reviewed_at": "2026-12-30",
+      "status": "reference-only",
+      "tags": [
+        "design",
+        "ui",
+        "ux",
+        "anti-slop",
+        "design-review",
+        "accessibility",
+        "performance",
+        "responsive",
+        "polish",
+        "landing-page"
+      ],
+      "use_when": "Reviewing or polishing an existing interface, refining a landing page or recording product and design conventions before implementation.",
+      "look_for": [
+        "Separate visual critique from accessibility, performance, theming and responsive audits",
+        "Targeted improvements to one component and explicit product/design context files",
+        "Local deterministic checks as an additional signal, not a replacement for manual review"
+      ],
+      "cautions": [
+        "Free open-source tooling and optional paid offerings are separate; verify current requirements before using paid features.",
+        "Initialization and refinement can change project files; start with a report on an isolated preview.",
+        "Do not treat linter results as proof of usability or conversion."
+      ],
+      "categories": [
+        "ui-ux",
+        "review"
+      ],
+      "summary": "Design critique, technical audits, deterministic UI checks and targeted refinement workflows."
+    },
+    {
+      "id": "unslop-anything",
+      "name": "Unslop Anything",
+      "url": "https://github.com/erkamyaman/unslop-anything",
+      "owner": "erkamyaman",
+      "type": "design-agent-skill",
+      "license": "MIT",
+      "license_source": "https://github.com/erkamyaman/unslop-anything/blob/main/LICENSE",
+      "reviewed_at": "2026-12-30",
+      "status": "reference-only",
+      "tags": [
+        "design",
+        "ui",
+        "ux",
+        "anti-slop",
+        "mobile",
+        "native",
+        "accessibility",
+        "code-scan",
+        "user-flow",
+        "review"
+      ],
+      "use_when": "Reviewing a mobile or web application for task friction, missing states, inaccessible controls or generic visual patterns before choosing fixes.",
+      "look_for": [
+        "Read-only review and code scan modes with scored findings",
+        "Native platform guidance, loading and error recovery, and comparison after fixes",
+        "Project-specific exceptions to avoid undoing intentional design choices"
+      ],
+      "cautions": [
+        "The open-source skill is distinct from the optional paid Deep Clean feature.",
+        "Run detectors locally after reviewing scripts; validate findings in a real browser or device.",
+        "A score is a heuristic, not an independent usability benchmark."
+      ],
+      "categories": [
+        "ui-ux",
+        "testing"
+      ],
+      "summary": "UX-first diagnosis and code scanning for generic web and native mobile interfaces."
+    },
+    {
+      "id": "unslop-ui-una",
+      "name": "Unslop UI (Una Kravets)",
+      "url": "https://github.com/una/unslop-ui",
+      "owner": "una",
+      "type": "design-agent-skill",
+      "license": "MIT",
+      "license_source": "https://github.com/una/unslop-ui/blob/main/LICENSE",
+      "reviewed_at": "2026-12-30",
+      "status": "reference-only",
+      "tags": [
+        "design",
+        "ui",
+        "ux",
+        "anti-slop",
+        "checklist",
+        "copy",
+        "accessibility",
+        "review",
+        "web"
+      ],
+      "use_when": "Inspecting an established web screen for unnecessary decoration, ambiguous copy, alignment, feedback and action hierarchy without replacing its identity.",
+      "look_for": [
+        "Concrete examples and exceptions for each review rule",
+        "Meaningful labels, errors, button hierarchy and consistent layout",
+        "Inspect rendered screens before changing files"
+      ],
+      "cautions": [
+        "An audit finding can be an intentional brand or product decision.",
+        "The upstream skill may edit files when invoked; request a report first when reviewing.",
+        "Do not install both projects named unslop-ui without checking command-name collisions."
+      ],
+      "categories": [
+        "ui-ux",
+        "review"
+      ],
+      "summary": "A focused checklist of 50 generic UI habits, with a remedy and exceptions for each."
+    },
+    {
+      "id": "unslop-ui-felipe",
+      "name": "Unslop UI (Felipe Basurto)",
+      "url": "https://github.com/felipebasurto/unslop-ui",
+      "owner": "felipebasurto",
+      "type": "design-agent-skill",
+      "license": "MIT",
+      "license_source": "https://github.com/felipebasurto/unslop-ui/blob/main/LICENSE",
+      "reviewed_at": "2026-12-30",
+      "status": "reference-only",
+      "tags": [
+        "design",
+        "ui",
+        "ux",
+        "anti-slop",
+        "dashboard",
+        "charts",
+        "kpi",
+        "data-visualization",
+        "copy",
+        "crm"
+      ],
+      "use_when": "Reviewing data-dense admin panels, analytics dashboards or CRM interfaces for redundant labels, fake indicators, noisy chart scaffolding and misleading hierarchy.",
+      "look_for": [
+        "Data visualization rules and relevant exceptions for operational statuses",
+        "Remove duplicated information without losing meaningful context",
+        "Opt-in surface changes rather than flattening a deliberate brand"
+      ],
+      "cautions": [
+        "Audit a scoped screen first; upstream instructions can otherwise assume broad editing scope.",
+        "Preserve real operational badges, warnings, units and chart semantics.",
+        "Name collision with Una's unslop-ui: choose one explicitly, do not load both blindly."
+      ],
+      "categories": [
+        "ui-ux",
+        "review"
+      ],
+      "summary": "Removes low-value UI copy and decoration with detailed rules for dashboards, charts and KPIs."
+    },
+    {
+      "id": "unslop-damir",
+      "name": "Unslop (Damir Sokolovsky)",
+      "url": "https://github.com/heydamir/unslop",
+      "owner": "heydamir",
+      "type": "design-agent-skill",
+      "license": "CC BY 4.0",
+      "license_source": "https://github.com/heydamir/unslop/blob/main/LICENSE",
+      "reviewed_at": "2026-12-30",
+      "status": "reference-only",
+      "tags": [
+        "design",
+        "ui",
+        "ux",
+        "anti-slop",
+        "redesign",
+        "visual-direction",
+        "typography",
+        "motion"
+      ],
+      "use_when": "A screen needs a distinctive visual identity, beyond a checklist of generic aesthetics, or a deliberately scoped redesign of an existing website.",
+      "look_for": [
+        "Audit and proposed direction before edits",
+        "Passes over layout, typography, color, copy and motion",
+        "Before/after review of real renders"
+      ],
+      "cautions": [
+        "Source is CC BY 4.0; preserve attribution if adapting content.",
+        "Optional screenshots and story videos need Playwright/Chromium and possibly ffmpeg; image services may incur fees.",
+        "Review changes to actual product behavior and preserve existing functionality."
+      ],
+      "categories": [
+        "ui-ux"
+      ],
+      "summary": "Staged redesign review that establishes a product-specific visual direction before refining individual layers."
+    },
+    {
+      "id": "signs-of-ai-design",
+      "name": "Signs of AI Design",
+      "url": "https://github.com/febbhav/signs-of-ai-design",
+      "owner": "febbhav",
+      "type": "design-reference",
+      "license": "CC BY-SA 4.0",
+      "license_source": "https://github.com/febbhav/signs-of-ai-design/blob/main/LICENSE",
+      "reviewed_at": "2026-12-30",
+      "status": "reference-only",
+      "tags": [
+        "design",
+        "visual-reference",
+        "anti-slop",
+        "branding",
+        "presentation",
+        "typography",
+        "research",
+        "critique"
+      ],
+      "use_when": "Researching recurring defaults in AI-assisted visual work and building a deliberate design critique with examples and counterexamples.",
+      "look_for": [
+        "Patterns in different media and their legitimate uses",
+        "False positives, uncertainty and changing model defaults",
+        "Design choices grounded in the product rather than blanket aesthetic prohibitions"
+      ],
+      "cautions": [
+        "A visual pattern is not evidence that AI made a work; avoid attribution claims about creators.",
+        "Share-alike and attribution apply to adaptations under CC BY-SA 4.0; link rather than copy into this MIT collection.",
+        "This is a guide, not a tested automated detector."
+      ],
+      "categories": [
+        "ui-ux"
+      ],
+      "summary": "A visual field guide spanning web interfaces, branding, presentations and other design media."
     }
   ],
   "categories": [

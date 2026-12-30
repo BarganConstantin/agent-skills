@@ -36,7 +36,7 @@ class ReferenceLibraryTests(unittest.TestCase):
                 self.assertIsNone(item["license_source"])
                 self.assertTrue(item["summary"])
                 continue
-            self.assertIn(item["license"], ("MIT", "Apache-2.0", "Per-item licenses; platform terms"))
+            self.assertIn(item["license"], ("MIT", "Apache-2.0", "CC BY 4.0", "CC BY-SA 4.0", "Per-item licenses; platform terms"))
             self.assertEqual(item["status"], "reference-only")
             reviewed = date.fromisoformat(item["reviewed_at"])
             if item["id"] in first_batch:
@@ -47,6 +47,28 @@ class ReferenceLibraryTests(unittest.TestCase):
                 self.assertEqual(item["license_source"], "https://21st.dev/terms")
             self.assertGreaterEqual(len(item["categories"]), 1)
             self.assertTrue(item["summary"])
+
+    def test_design_audit_references_are_distinct_and_licensed(self):
+        entries = {entry["id"]: entry for entry in self.data["entries"]}
+        expected = {
+            "impeccable": ("pbakaus/impeccable", "Apache-2.0"),
+            "unslop-anything": ("erkamyaman/unslop-anything", "MIT"),
+            "unslop-ui-una": ("una/unslop-ui", "MIT"),
+            "unslop-ui-felipe": ("felipebasurto/unslop-ui", "MIT"),
+            "unslop-damir": ("heydamir/unslop", "CC BY 4.0"),
+            "signs-of-ai-design": ("febbhav/signs-of-ai-design", "CC BY-SA 4.0"),
+        }
+        for key, (repo, license_name) in expected.items():
+            entry = entries[key]
+            self.assertEqual(entry["url"], "https://github.com/" + repo)
+            self.assertEqual(entry["license"], license_name)
+            self.assertEqual(entry["status"], "reference-only")
+        self.assertIn("unslop-ui-felipe", {
+            item["id"] for item in library.search(self.data, "dashboard charts KPI", 5, "ui-ux")
+        })
+        self.assertIn("unslop-anything", {
+            item["id"] for item in library.search(self.data, "mobile native UX", 5, "ui-ux")
+        })
 
     def test_ui_design_query_returns_relevant_saved_links(self):
         found = library.search(self.data, "UI design for a landing page", 5, "ui-ux")
