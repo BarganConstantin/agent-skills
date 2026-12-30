@@ -16,6 +16,8 @@ Clone the repository, then **open `docs/library-explorer.html` in your web brows
 | Editable component source you maintain in your project | [shadcn/ui components](https://ui.shadcn.com/docs/components) | Local customization, dependencies and upstream update maintenance. |
 | Visual examples or a specific component/template | [21st.dev](https://21st.dev/) | Item-specific license, dependencies and platform terms; preview media is separate from code. |
 | A stronger visual direction or landing page | [Hallmark](https://github.com/Nutlope/hallmark) or [AI Design Skills](https://github.com/elayadesign/ai-design-skills) | Fit with the existing product and available browser tools. |
+| Critique and polish an existing web UI | [Impeccable](https://github.com/pbakaus/impeccable) or [Unslop UI (Una)](https://github.com/una/unslop-ui) | Audit one screen first; respect product identity and distinguish heuristics from real usability. |
+| Mobile UX or data-heavy dashboards | [Unslop Anything](https://github.com/erkamyaman/unslop-anything) or [Unslop UI (Felipe)](https://github.com/felipebasurto/unslop-ui) | Test real task flows; preserve operational indicators and chart meaning. |
 | Local distributed services and observability | [Backend / API](#backend--api): Aspire | Whether its app model fits your existing services. |
 | Backend agents and orchestration | [Backend / API](#backend--api): Microsoft Agent Framework | Runtime, hosting model and integration requirements. |
 | Breaking API changes | [Code Review](#code-review): oasdiff | The actual old/new OpenAPI specifications. |
@@ -31,13 +33,13 @@ The sections below contain the full saved notes. Nothing here installs itself.
 <!-- BEGIN GENERATED LIBRARY — edit catalog.json, not this section -->
 ## Browse by area
 
-[**UI / UX**](#ui--ux) · 26 references
+[**UI / UX**](#ui--ux) · 32 references
 [**Backend / API**](#backend--api) · 3 references
-[**Code Review**](#code-review) · 3 references
-[**Testing / QA**](#testing--qa) · 3 references
+[**Code Review**](#code-review) · 6 references
+[**Testing / QA**](#testing--qa) · 4 references
 [**Agent Workflows**](#agent-workflows) · 3 references
 
-> **33 unique sources** · 38 category placements. A project may appear in more than one section without being duplicated in the catalog. New unreviewed bookmarks are collected in the Inbox.
+> **39 unique sources** · 48 category placements. A project may appear in more than one section without being duplicated in the catalog. New unreviewed bookmarks are collected in the Inbox.
 
 ## Explore saved projects
 
@@ -73,6 +75,12 @@ Interfaces, visual systems, motion and meaningful first impressions.
 | **[Mobbin](https://mobbin.com/)** | A searchable reference library of real mobile and web app screens. | Research how products present onboarding, data entry, settings and empty states. | Unverified |
 | **[Logo To Use](https://logotouse.com/)** | A premium gallery of Figma-editable logos for design projects and mockups. | Explore logo directions or select a placeholder after checking the terms for the intended use. | Unverified |
 | **[Paper Animation](https://paperanimation.ai/)** | A tool that turns selected objects in images into paper-style animations. | Create short clips for campaigns, social posts or visual experiments. | Unverified |
+| **[Impeccable](https://github.com/pbakaus/impeccable)** | Design critique, technical audits, deterministic UI checks and targeted refinement workflows. | Reviewing or polishing an existing interface, refining a landing page or recording product and design conventions before implementation. | [Apache-2.0](https://github.com/pbakaus/impeccable/blob/main/LICENSE) |
+| **[Unslop Anything](https://github.com/erkamyaman/unslop-anything)** | UX-first diagnosis and code scanning for generic web and native mobile interfaces. | Reviewing a mobile or web application for task friction, missing states, inaccessible controls or generic visual patterns before choosing fixes. | [MIT](https://github.com/erkamyaman/unslop-anything/blob/main/LICENSE) |
+| **[Unslop UI (Una Kravets)](https://github.com/una/unslop-ui)** | A focused checklist of 50 generic UI habits, with a remedy and exceptions for each. | Inspecting an established web screen for unnecessary decoration, ambiguous copy, alignment, feedback and action hierarchy without replacing its identity. | [MIT](https://github.com/una/unslop-ui/blob/main/LICENSE) |
+| **[Unslop UI (Felipe Basurto)](https://github.com/felipebasurto/unslop-ui)** | Removes low-value UI copy and decoration with detailed rules for dashboards, charts and KPIs. | Reviewing data-dense admin panels, analytics dashboards or CRM interfaces for redundant labels, fake indicators, noisy chart scaffolding and misleading hierarchy. | [MIT](https://github.com/felipebasurto/unslop-ui/blob/main/LICENSE) |
+| **[Unslop (Damir Sokolovsky)](https://github.com/heydamir/unslop)** | Staged redesign review that establishes a product-specific visual direction before refining individual layers. | A screen needs a distinctive visual identity, beyond a checklist of generic aesthetics, or a deliberately scoped redesign of an existing website. | [CC BY 4.0](https://github.com/heydamir/unslop/blob/main/LICENSE) |
+| **[Signs of AI Design](https://github.com/febbhav/signs-of-ai-design)** | A visual field guide spanning web interfaces, branding, presentations and other design media. | Researching recurring defaults in AI-assisted visual work and building a deliberate design critique with examples and counterexamples. | [CC BY-SA 4.0](https://github.com/febbhav/signs-of-ai-design/blob/main/LICENSE) |
 
 ### Backend / API
 
@@ -93,6 +101,9 @@ Spot regressions, interrogate assumptions and review changes before shipping.
 | **[oasdiff](https://github.com/oasdiff/oasdiff)** | Compare OpenAPI specifications and surface breaking changes in local tooling or CI. | Reviewing backend API changes, migrating consumers, auditing schema changes and adding compatibility checks to pull requests. | [Apache-2.0](https://github.com/oasdiff/oasdiff/blob/main/LICENSE) |
 | **[Superpowers](https://github.com/obra/superpowers)** | Composable agent workflows for planning, test-driven work, debugging and verification. | Reviewing plans, implementing changes with evidence, debugging systematically, or creating a repeatable test-first agent workflow. | [MIT](https://github.com/obra/superpowers/blob/main/LICENSE) |
 | **[Spec Kit](https://github.com/github/spec-kit)** | Structured specification, feature planning, bug investigation and decision reviews for coding agents. | Starting a complex feature, reviewing ambiguous requirements or creating a traceable plan and decision record before implementation. | [MIT](https://github.com/github/spec-kit/blob/main/LICENSE) |
+| **[Impeccable](https://github.com/pbakaus/impeccable)** | Design critique, technical audits, deterministic UI checks and targeted refinement workflows. | Reviewing or polishing an existing interface, refining a landing page or recording product and design conventions before implementation. | [Apache-2.0](https://github.com/pbakaus/impeccable/blob/main/LICENSE) |
+| **[Unslop UI (Una Kravets)](https://github.com/una/unslop-ui)** | A focused checklist of 50 generic UI habits, with a remedy and exceptions for each. | Inspecting an established web screen for unnecessary decoration, ambiguous copy, alignment, feedback and action hierarchy without replacing its identity. | [MIT](https://github.com/una/unslop-ui/blob/main/LICENSE) |
+| **[Unslop UI (Felipe Basurto)](https://github.com/felipebasurto/unslop-ui)** | Removes low-value UI copy and decoration with detailed rules for dashboards, charts and KPIs. | Reviewing data-dense admin panels, analytics dashboards or CRM interfaces for redundant labels, fake indicators, noisy chart scaffolding and misleading hierarchy. | [MIT](https://github.com/felipebasurto/unslop-ui/blob/main/LICENSE) |
 
 ### Testing / QA
 
@@ -103,6 +114,7 @@ Real-browser evidence, reproducible checks and test-first workflows.
 | **[Playwright MCP](https://github.com/microsoft/playwright-mcp)** | Give agents real browser navigation and interaction through a structured MCP interface. | An agent needs to inspect a safe local app, reproduce a user journey, or gather actual interactive browser evidence. | [Apache-2.0](https://github.com/microsoft/playwright-mcp/blob/main/LICENSE) |
 | **[Playwright CLI](https://github.com/microsoft/playwright-cli)** | Run browser actions and inspect pages from a CLI; useful with coding-agent skill workflows. | An agent or developer prefers concise shell-driven browser checks, screenshots, selector inspection or test reproduction. | [Apache-2.0](https://github.com/microsoft/playwright-cli/blob/main/LICENSE) |
 | **[Superpowers](https://github.com/obra/superpowers)** | Composable agent workflows for planning, test-driven work, debugging and verification. | Reviewing plans, implementing changes with evidence, debugging systematically, or creating a repeatable test-first agent workflow. | [MIT](https://github.com/obra/superpowers/blob/main/LICENSE) |
+| **[Unslop Anything](https://github.com/erkamyaman/unslop-anything)** | UX-first diagnosis and code scanning for generic web and native mobile interfaces. | Reviewing a mobile or web application for task friction, missing states, inaccessible controls or generic visual patterns before choosing fixes. | [MIT](https://github.com/erkamyaman/unslop-anything/blob/main/LICENSE) |
 
 ### Agent Workflows
 

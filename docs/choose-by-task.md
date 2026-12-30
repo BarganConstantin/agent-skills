@@ -38,6 +38,10 @@ They are not included as installed dependencies in this repository.
 | Find a visual example or template | [21st.dev](https://21st.dev/) | Browse for a specific interaction or page; check each item’s rights and dependencies before copying. |
 | Find a specific animated interaction | [DesignBookmark Motion](https://designbookmark.com/motion) | Compare live component animations and hand an example to a coding agent; verify original code rights, dependencies and reduced-motion behavior before adopting it. |
 | Improve visual direction and page composition | [Hallmark](https://github.com/Nutlope/hallmark), [AI Design Skills](https://github.com/elayadesign/ai-design-skills) | Design guidance and workflows, rather than a replacement for your existing component API. |
+| Audit and polish existing UI | [Impeccable](https://github.com/pbakaus/impeccable) or [Unslop UI (Una)](https://github.com/una/unslop-ui) | Use a scoped critique first; check accessibility, clarity, and intentional brand exceptions. |
+| Improve native/mobile UX and task flows | [Unslop Anything](https://github.com/erkamyaman/unslop-anything) | Review on the target platform; validate loading, errors and interaction on a real render. |
+| Declutter data-heavy dashboards | [Unslop UI (Felipe)](https://github.com/felipebasurto/unslop-ui) | Preserve meaningful statuses, metrics, units and chart semantics. |
+| Establish a more distinctive redesign direction | [Unslop (Damir)](https://github.com/heydamir/unslop), [Signs of AI Design](https://github.com/febbhav/signs-of-ai-design) | Audit first, retain intentional choices, review the Creative Commons licenses before adapting. |
 | Compose and inspect local services | [Aspire](https://github.com/microsoft/aspire) | Distributed app development and observability. |
 | Build backend agent workflows | [Microsoft Agent Framework](https://github.com/microsoft/agent-framework) | Agent orchestration and hosting; check the current runtime and API. |
 | Review API compatibility | [oasdiff](https://github.com/oasdiff/oasdiff) | Compare OpenAPI specifications for breaking changes. |
