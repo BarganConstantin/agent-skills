@@ -78,9 +78,9 @@
     const rows = [e, ...e.querySelectorAll('*')].filter(x => !ignored(x)).flatMap(lines).map(r => r.bottom).sort((a, b) => a - b);
     const count = rows.filter((bottom, i) => !i || bottom - rows[i - 1] > 8).length;
     if (button && count > 1 && box.height < 90) hints.push(`button text takes ${count} lines: ${name(e)}`);
-    // a small box can answer a wider touch through its own ::after
+    // a small box can answer a wider touch through its own ::after, unless it clips its overflow and cuts the ::after back to its box
     const wider = getComputedStyle(e, '::after');
-    const reach = wider.content !== 'none' && wider.position === 'absolute' && wider.pointerEvents !== 'none' ? { width: parseFloat(wider.width) || 0, height: parseFloat(wider.height) || 0 } : { width: 0, height: 0 };
+    const reach = wider.content !== 'none' && wider.position === 'absolute' && wider.pointerEvents !== 'none' && /visible/.test(style.overflow) ? { width: parseFloat(wider.width) || 0, height: parseFloat(wider.height) || 0 } : { width: 0, height: 0 };
     if (touch && style.display !== 'inline' && Math.min(Math.max(box.width, reach.width), Math.max(box.height, reach.height)) < 24) hints.push(`small touch target ${Math.round(box.width)}x${Math.round(box.height)}: ${name(e)}`);
   }
 
@@ -114,7 +114,8 @@
     kids.slice(1).forEach(({ k, box }, i) => {
       const before = kids[i];
       const row = box.top < before.box.bottom - 2 && box.bottom > before.box.top + 2;
-      const gap = box.left - before.box.right;
+      // row-reverse draws the items from the right: measure the gap on screen, whichever side each item is on
+      const gap = Math.max(box.left - before.box.right, before.box.left - box.right);
       if (row && (gap < -1 || (style.justifyContent === 'space-between' && gap < (before.k.matches('svg') || k.matches('svg') ? 4 : 8)))) errors.push(`too close, ${Math.round(gap)}px apart: ${name(before.k)} and ${name(k)}`);
     });
   }
