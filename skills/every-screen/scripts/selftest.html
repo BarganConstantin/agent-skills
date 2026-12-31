@@ -21,7 +21,10 @@
 <section style="display: flex"><b style="white-space: nowrap; margin-right: 8px">Fine logo fits</b><b style="width: 120px; padding: 6px; background: #246; color: #fff">Fine button box</b></section>
 <section><button style="width: 18px; height: 18px; padding: 0; font-size: 9px">x</button></section>
 <section><button class="wide" style="position: relative; width: 18px; height: 18px; padding: 0; font-size: 9px" aria-label="Fine small box">+</button></section>
+<section><button class="wide" style="position: relative; width: 18px; height: 18px; padding: 0; overflow: hidden; font-size: 9px" aria-label="Clipped hit box"></button></section>
 <section style="display: flex; gap: 8px"><b style="order: 2">Fine second</b><b style="order: 1">Fine first in sight</b></section>
+<section style="display: flex; flex-direction: row-reverse; justify-content: flex-end; align-items: center; gap: 6px"><span style="width: 12px; height: 12px; background: #c33"></span><span>Fine reversed row, its square after the name</span></section>
+<section style="display: flex; flex-direction: row-reverse; justify-content: flex-end; align-items: center"><span style="width: 12px; height: 12px; margin-left: -30px; background: #c33"></span><span>Square drawn over this name</span></section>
 <section style="display: flex; gap: 8px"><b style="width: 56px">Fine</b><button style="margin-left: -12px; padding: 8px 12px; border: 0; background: none">Fine quiet button</button></section>
 <section style="position: relative; height: 60px"><p style="margin: 0">Paragraph under the price box</p><div style="position: absolute; left: 120px; top: 14px; padding: 6px; background: #fff; border: 1px solid">Price $15</div></section>
 <section><p>Fine paragraph that wraps on two lines because it is a normal long sentence.</p><a class="btn">Fine button</a></section>
@@ -34,6 +37,6 @@
 <section style="display: grid; grid-template-columns: 70px 1fr; gap: 8px"><p style="margin: 0; overflow-wrap: anywhere">https://shop.example.com/spring-sale/city-bike</p><p style="margin: 0">Wide column beside it</p></section>
 <section style="display: grid; grid-template-columns: 70px 1fr; gap: 8px"><p style="margin: 0">Fine 12</p><p style="margin: 0">Fine wide column with a long sentence that wraps over several lines in its own room</p></section>
 <script type="application/json" id="expected">
-{ "find": ["page scrolls sideways", "text is cut: \"Cut heading", "text leaves the screen: \"This line", "button text takes 2 lines: \"Two line", "field value is cut: \"490154", "under 16px: \"a\"", "too close, 3px apart: \"Logo touches\"", "small touch target 18x18", "text runs into another element: \"Spilling logo\"", "\"Price $15\" may cover \"Paragraph", "short word alone on a title line: \"and\"", "squeezed column, text takes"] }
+{ "find": ["page scrolls sideways", "text is cut: \"Cut heading", "text leaves the screen: \"This line", "button text takes 2 lines: \"Two line", "field value is cut: \"490154", "under 16px: \"a\"", "too close, 3px apart: \"Logo touches\"", "small touch target 18x18", "small touch target 18x18: \"Clipped hit box\"", "too close, -30px apart: \"SPAN\" and \"Square drawn over", "text runs into another element: \"Spilling logo\"", "\"Price $15\" may cover \"Paragraph", "short word alone on a title line: \"and\"", "squeezed column, text takes"] }
 </script>
 </html>
