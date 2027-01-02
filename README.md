@@ -23,6 +23,7 @@ Skills are installable instructions. Library entries are bookmarks, not installe
 | [figma-design-system](skills/figma-design-system/SKILL.md) | Design tokens, components and states in Figma before code. | Figma MCP |
 | [socratic-tutor](skills/socratic-tutor/SKILL.md) | Learn through questions, practice and progress checks. [MIT and source](skills/socratic-tutor/UPSTREAM.md). | No extra tools |
 | [learn-taste](skills/learn-taste/SKILL.md) | Turns the design corrections of a session into written rules with their reason, so the next agent stops repeating them. Run it yourself at the end of a session. [MIT and source](skills/learn-taste/UPSTREAM.md). | No extra tools |
+| [ui-research](skills/ui-research/SKILL.md) | Opens the products that solve a UI question best, measures them and ends with one recommendation. [MIT and source](skills/ui-research/UPSTREAM.md). | browser tool |
 
 ## Install
 
@@ -38,6 +39,7 @@ npx skills add BarganConstantin/agent-skills --skill every-screen
 npx skills add BarganConstantin/agent-skills --skill figma-design-system
 npx skills add BarganConstantin/agent-skills --skill socratic-tutor
 npx skills add BarganConstantin/agent-skills --skill learn-taste
+npx skills add BarganConstantin/agent-skills --skill ui-research
 ```
 
 Or copy `skills/<name>/` into `~/.claude/skills/` or `.agents/skills/`.
